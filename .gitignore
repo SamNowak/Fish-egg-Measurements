@@ -1,0 +1,33 @@
+# ===========================================================================
+# Research data — never committed. Obtain separately; see README.
+# ===========================================================================
+AEL Fecundity/
+*.czi
+sauger_fecundity_datasheet.csv
+
+# ===========================================================================
+# Pipeline output — ignore everything except the small committed sample.
+# (Note "output/*" not "output/" — you cannot re-include a child of an
+#  excluded directory, so the directory itself must stay un-excluded.)
+# ===========================================================================
+output/*
+!output/sample/
+
+# ===========================================================================
+# Python
+# ===========================================================================
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===========================================================================
+# Local tooling / OS
+# ===========================================================================
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
